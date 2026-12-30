@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# MTIS2 specific
+mtis2/mtis_journal.db
+mtis2/data_cache/
+# Live trading credentials never committed
+# Demo approval flag never committed
+# Temp files
+*.tmp
